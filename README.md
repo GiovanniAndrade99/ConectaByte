@@ -33,6 +33,9 @@ Sirva o conteúdo por HTTP em vez de abrir os arquivos diretamente no navegador.
 ├── public/                    # Raiz do site publicado
 │   ├── index.html             # Landing page
 │   ├── privacidade.html       # Informações sobre privacidade e cookies
+│   ├── 404.html               # Página não encontrada (estilos em assets/404.css)
+│   ├── robots.txt             # Instruções para buscadores
+│   ├── sitemap.xml            # Lista de páginas para buscadores
 │   ├── _headers               # Cabeçalhos para hosts compatíveis
 │   ├── .well-known/
 │   │   └── security.txt       # Canal de contato de segurança
@@ -65,6 +68,10 @@ Configure o projeto com estes valores:
 | Diretório raiz do projeto | raiz do repositório |
 
 O arquivo `public/_headers` define cabeçalhos em provedores que reconhecem esse formato. Confirme na documentação e nas configurações do provedor que as regras estão sendo aplicadas após o deploy.
+
+### Domínio
+
+O endereço `https://conectabyte.com.br` aparece nas metatags e no JSON-LD de `index.html`, no `canonical` de `privacidade.html`, em `robots.txt` e em `sitemap.xml`. Se o site for publicado em outro domínio, atualize todos. A imagem de prévia de links é `public/assets/og-image.png` (1200×630).
 
 ## Segurança e manutenção
 

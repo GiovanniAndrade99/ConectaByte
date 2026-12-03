@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://conectabyte.com.br/sitemap.xml
