@@ -588,6 +588,7 @@ header.top.hide { transform: translateY(-100%); }
 .extra b { display: block; font: 600 .95rem Poppins, sans-serif; }
 .extra .v { display: block; margin: 4px 0 8px; font: 600 1.05rem Poppins, sans-serif; color: var(--orange-3); font-variant-numeric: tabular-nums; }
 .extra p { margin: 0; font-size: .85rem; color: var(--ink-3); }
+.extra-half { grid-column: span 2; }
 .extra-wide { grid-column: 1 / -1; display: flex; align-items: center; gap: 36px; }
 .extra-wide .extra-head { flex: none; padding-right: 32px; border-right: 1px solid var(--line); }
 .extra-wide .extra-head b { font-size: 1.05rem; }
@@ -866,6 +867,7 @@ html.intro .hero-arc .a-sweep, html.intro .hero-arc .a-glow, html.intro .hero-ar
   .plane { left: -6%; top: 170px; transform: rotateX(54deg) rotateZ(-30deg) scale(.8); }
   .sup { padding: 24px 22px; }
   .plans, .extras, .ports { grid-template-columns: 1fr; }
+  .extra-half { grid-column: 1 / -1; }
   .extra-wide { flex-direction: column; align-items: stretch; gap: 16px; }
   .extra-wide .extra-head { padding-right: 0; padding-bottom: 14px; border-right: 0; border-bottom: 1px solid var(--line); }
   .promo-row { flex-wrap: wrap; }
