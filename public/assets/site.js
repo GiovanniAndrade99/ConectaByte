@@ -36,13 +36,11 @@
 
   /* ---------- Cookies ---------- */
   const cookieBanner = $('#cookieBanner');
-  const consentKey = 'conectabyte-cookie-preferences-v1';
-  let needsConsent = true;
-  try { needsConsent = !localStorage.getItem(consentKey); } catch {}
+  const needsConsent = !window.cbConsent?.read();
   // So aparece depois da introducao, para nao cobrir o gancho de abertura
   const showCookies = () => { if (needsConsent) setTimeout(() => { cookieBanner.hidden = false; }, 900); };
-  $$('[data-cookie-save]').forEach(b => b.addEventListener('click', () => {
-    try { localStorage.setItem(consentKey, JSON.stringify({ necessary: true, analytics: false, advertising: false, savedAt: new Date().toISOString() })); } catch {}
+  $$('[data-cookie-accept], [data-cookie-reject]').forEach(b => b.addEventListener('click', () => {
+    window.cbConsent?.save(b.hasAttribute('data-cookie-accept'));
     cookieBanner.hidden = true;
   }));
   $$('[data-cookie-settings]').forEach(b => b.addEventListener('click', () => { cookieBanner.hidden = false; cookieBanner.scrollIntoView({ block: 'end' }); }));

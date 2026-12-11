@@ -80,7 +80,7 @@ O endereço `https://conectabyte.com.br` aparece nas metatags e no JSON-LD de `i
 - A política Trusted Types está ativa. No JavaScript, construa conteúdo com APIs do DOM, como `document.createElement`, `textContent` e `replaceChildren`; não use `innerHTML`.
 - Todo arquivo em `public/` é acessível aos visitantes. Não coloque credenciais, tokens, chaves privadas ou dados confidenciais nessa pasta.
 - O formulário de contato usa o WhatsApp e não armazena os dados em um servidor da ConectaByte.
-- O aviso de privacidade informa o funcionamento dos cookies e permite salvar a recusa de cookies opcionais no armazenamento local do navegador.
+- O aviso de privacidade informa o funcionamento dos cookies e permite aceitar ou recusar o Google Analytics. O ID de medição fica em `public/assets/analytics.js` (vazio = desligado).
 
 ## Alterações no site
 

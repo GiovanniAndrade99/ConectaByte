@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <!-- Copia da CSP do _headers: protege mesmo em hospedagens que ignoram o _headers (ex.: GitHub Pages).
      Se mudar uma, mude a outra. frame-ancestors so funciona no cabecalho. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; form-action 'self' https://wa.me; base-uri 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.googletagmanager.com; style-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; manifest-src 'self'; form-action 'self' https://wa.me; base-uri 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types conectabyte-ga goog#html">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>ConectaByte | Sites e sistemas em Agudos e região</title>
@@ -45,6 +45,7 @@
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/boot.js"></script>
+<script src="assets/analytics.js" defer></script>
 <script src="assets/site.js" defer></script>
 </head>
 <body>
@@ -908,8 +909,8 @@
 
 <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Preferências de cookies" hidden>
   <h2>Sua privacidade importa</h2>
-  <p>Este site não usa cookies de publicidade ou analytics. Guardamos apenas sua escolha neste navegador. <a href="privacidade.html">Saiba mais na política de privacidade.</a></p>
-  <div class="cookie-actions"><button class="btn btn-primary" type="button" data-cookie-save>Entendi</button><button class="btn btn-ghost" type="button" data-cookie-settings>Configurar</button></div>
+  <p>Com o seu aceite, usamos o Google Analytics para medir as visitas. Não usamos cookies de publicidade. <a href="privacidade.html">Saiba mais na política de privacidade.</a></p>
+  <div class="cookie-actions"><button class="btn btn-primary" type="button" data-cookie-accept>Aceitar</button><button class="btn btn-ghost" type="button" data-cookie-reject>Recusar</button></div>
 </div>
 </body>
 </html>
